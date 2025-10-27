@@ -1,0 +1,8 @@
+Team,  
+Please find below the updated contact list:  
+- Marketing: john.doe@company.com  
+- Sales: emily.roberts@company.com  
+- Support: helpdesk@company.com  
+For any HR-related queries, reach out to hr@company.com.  
+Thanks,  
+Admin
